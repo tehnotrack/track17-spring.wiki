@@ -168,5 +168,3 @@ Changes to be committed:
 ![alt tag](https://raw.githubusercontent.com/arhangeldim/messenger/master/wiki/ci_report.png)
 
 Исправляйте ваш код и отправляйте изменения снова, пока не пройдут все тесты. Только после этого мы проводим код-ревью.
-
-Добавьте меня в созданный pull request, чтобы я смог оставлять комментарии.
