@@ -1,6 +1,6 @@
 # Сроки сдачи. Оценка
 
-Сдача до 03.11 (25 баллов)
+Сдача до 28.03 (20 баллов)
 
 Пакет в репозитории track.container
 
@@ -17,66 +17,17 @@
 
 ```java
 
-class Car {
-  private Engine engine;
-  private Gear gear;
-}
-
-class Gear {
-  private int count;
-}
-
-class Engine {
-  private int power;
-}
+class Car
+class Engine
+class Gear
 
 ```
 
-конфиг будет выглядеть так (в формате JSON)
+Задан конфиг в формате JSON
 
-##JSON
+src/main/resources/config.json
 
-```json
-
-{
-  "beans": [
-    {
-      "id": "carBean",
-      "className": "track.container.beans.Car",
-      "properties": [
-        {
-          "name": "gear",
-          "ref": "gearBean"
-        },
-        {
-          "name": "engine",
-          "ref": "engineBean"
-        }
-      ]
-    },
-    {
-      "id": "gearBean",
-      "className": "track.container.beans.Gear",
-      "properties": [
-        {
-          "name": "count",
-          "val": "6"
-        }
-      ]
-    },
-    {
-      "id": "engineBean",
-      "className": "track.container.beans.Engine",
-      "properties": [
-        {
-          "name": "power",
-          "val": "200"
-        }
-      ]
-    }
-  ]
-}
-```
+Можно использовать вариант в xml, который будет выглядеть так:
 
 ##XML
 
@@ -113,7 +64,7 @@ class Engine {
   * val - примитивное значение, или
   * ref - поле ссылается на другой объект
 
-Таким, образом, конфиг эквивалентен такому коду
+Этот конфиг эквивалентен такому коду:
 
 ```java
 Gear gear = new Gear();
@@ -136,27 +87,7 @@ car.setPower(power);
 http://www.studytrails.com/java/json/jackson-create-json/
 http://www.journaldev.com/2324/jackson-json-java-parser-api-example-tutorial
 
-Пример чтения конфига:
-
-```java
-public class YourClass {
-    public int value;
-    
-    // need empty constractor
-    public YourClass() {
-    }
-    
-    // need default constructor
-    public YourClass(int value) {
-        this.value = value;
-    }
-}
-
-public void readJson() {
-    ObjectMapper mapper = new ObjectMapper();
-    YourClass yourClass = mapper.readValue(new File("/path/to/file"), YourClass.class);
-}
-```
+Пример чтения конфига в src/main/java/track/lections/lection4
 
 ### XML
 
