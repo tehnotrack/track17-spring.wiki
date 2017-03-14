@@ -10,4 +10,5 @@
 
 
 1. [Задание 1 - файлы](https://github.com/tehnotrack/track17-spring/wiki/homework-1)
-2. [Задание 2 - списки](https://github.com/tehnotrack/track17-spring/wiki/3-object-oriented-design) 
+2. [Задание 2 - списки](https://github.com/tehnotrack/track17-spring/wiki/3-object-oriented-design)
+3. [Задание 3 - контейнер](https://github.com/tehnotrack/track17-spring/wiki/task_container)
