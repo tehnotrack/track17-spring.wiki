@@ -26,7 +26,7 @@
 Теперь у вас есть локальная копия проекта, с которой уже можно работать
 Введите команду
 
-    $ cd track16 (перейти в папку с проектом)
+    $ cd track17 (перейти в папку с проектом)
     $ git status
 
 и удостоверьтесь, что все ок.
@@ -39,7 +39,7 @@
 
 Добавим связь с общекурсовым репозиторием (upstream) и проверим:
 
-    $ git remote add upstream https://github.com/tehnotrack/track17-spring.git
+    $ git remote add upstream https://github.com/tehnotrack/track17-autumn.git
     $ git remote -v
     origin  https://github.com/YOUR_USERNAME/YOUR_FORK.git (fetch)
     origin  https://github.com/YOUR_USERNAME/YOUR_FORK.git (push)
@@ -159,7 +159,7 @@ Changes to be committed:
 
 ![alt tag](https://raw.githubusercontent.com/arhangeldim/messenger/master/wiki/create_pull_req_1.png)
 
-Теперь вы перешли в мой репозиторий и готовы создать реквест в основной репозиторий. Проверьте, что создаете реквест в ветку tehnotrack/track17-spring::master из своей ветки с задачей (В примере Okriw/messenger::Okriw-authorization)
+Теперь вы перешли в мой репозиторий и готовы создать реквест в основной репозиторий. Проверьте, что создаете реквест в ветку tehnotrack/track17-autumn::master из своей ветки с задачей (В примере Okriw/messenger::Okriw-authorization)
 
 ![alt tag](https://raw.githubusercontent.com/arhangeldim/messenger/master/wiki/pull_request.png)
 
