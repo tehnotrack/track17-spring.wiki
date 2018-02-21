@@ -1,6 +1,6 @@
 # Актуальный репозиторий курса 
 
-[tehnotrack/track17-autumn](https://github.com/tehnotrack/track17-autumn)
+[tehnotrack/track18-spring](https://github.com/tehnotrack/track18-spring)
 
 
 
@@ -12,21 +12,21 @@
 3. Прочитать немного, что это такое (например, https://githowto.com/ru)
 
 # Репозиторий курса
-Репозиторий курса доступен здесь https://github.com/tehnotrack/track17-autumn
+Репозиторий курса доступен здесь https://github.com/tehnotrack/track18-spring
 Для начала работы, вам нужно сделать fork, нажмите соответствующую кнопку и вы получите копию нашего проекта в своем репозитории. (Читать на русском - http://zencoder.ru/git/fork-github/ на англ - https://help.github.com/articles/fork-a-repo/)
 
-Теперь у вас есть собственный репозиторий с нашим проектам по адресу https://github.com/[your_name]/track17, дальнейшие действия проводятся с ним.
+Теперь у вас есть собственный репозиторий с нашим проектам по адресу https://github.com/[your_name]/track18, дальнейшие действия проводятся с ним.
 
 ## Клонируем репозиторий
 Локально на компьютере создаем папку, в которой будут хранится проекты, например /Users/Dima/git
 В ней зовем команду (точный адрес смотрите в своем репозитории, символ $ вводить не нужно, это просто метка, что мы вводим текст в консоли)
 
-    $ git clone https://github.com/[your_name]/track17.git
+    $ git clone https://github.com/[your_name]/track18.git
 
 Теперь у вас есть локальная копия проекта, с которой уже можно работать
 Введите команду
 
-    $ cd track17 (перейти в папку с проектом)
+    $ cd track18 (перейти в папку с проектом)
     $ git status
 
 и удостоверьтесь, что все ок.
@@ -39,12 +39,12 @@
 
 Добавим связь с общекурсовым репозиторием (upstream) и проверим:
 
-    $ git remote add upstream https://github.com/tehnotrack/track17-autumn.git
+    $ git remote add upstream https://github.com/tehnotrack/track18-spring.git
     $ git remote -v
     origin  https://github.com/YOUR_USERNAME/YOUR_FORK.git (fetch)
     origin  https://github.com/YOUR_USERNAME/YOUR_FORK.git (push)
-    upstream  https://github.com/tehnotrack/track17-autumn.git (fetch)
-    upstream  https://github.com/tehnotrack/track17-autumn.git (push)
+    upstream  https://github.com/tehnotrack/track18-spring.git (fetch)
+    upstream  https://github.com/tehnotrack/track18-spring.git (push)
 
 ## Синхронизация с upstream
 Посколько задания выкладываются в upstream, вам нужно уметь вытягивать код оттуда. (https://help.github.com/articles/syncing-a-fork/)
@@ -159,7 +159,7 @@ Changes to be committed:
 
 ![alt tag](https://raw.githubusercontent.com/arhangeldim/messenger/master/wiki/create_pull_req_1.png)
 
-Теперь вы перешли в мой репозиторий и готовы создать реквест в основной репозиторий. Проверьте, что создаете реквест в ветку tehnotrack/track17-autumn::master из своей ветки с задачей (В примере Okriw/messenger::Okriw-authorization)
+Теперь вы перешли в мой репозиторий и готовы создать реквест в основной репозиторий. Проверьте, что создаете реквест в ветку tehnotrack/track18-spring::master из своей ветки с задачей (В примере Okriw/messenger::Okriw-authorization)
 
 ![alt tag](https://raw.githubusercontent.com/arhangeldim/messenger/master/wiki/pull_request.png)
 
